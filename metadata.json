@@ -1,0 +1,5 @@
+{
+  "name": "CoLedger - 多人实时协作记账",
+  "description": "支持多人实时同步、多账本管理及智能结算建议的协作记账应用。",
+  "requestFramePermissions": []
+}
